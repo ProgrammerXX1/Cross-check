@@ -1,0 +1,215 @@
+2025-12-01 10:11:13 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 10:12:44 | INFO     | plagio:_extract_text_from_file_bytes:73 | [extract_for_check] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-01 10:12:44 | INFO     | plagio:log_mem:29 | [mem] extract_for_check: start fname=book_145249_ocr.docx: rss_mb=84.3 MB
+2025-12-01 10:12:44 | INFO     | plagio:_extract_text_from_file_bytes:156 | [extract_for_check] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-01 10:12:44 | INFO     | plagio:log_mem:29 | [mem] extract_for_check: done fname=book_145249_ocr.docx: rss_mb=106.6 MB
+2025-12-01 10:12:47 | INFO     | plagio:cross_init_files:367 | [cross_init_files] session_id=1 docs=1
+2025-12-01 10:24:24 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 10:27:03 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 10:27:18 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-01 10:27:18 | INFO     | plagio:log_mem:29 | [mem] cross_extract: start fname=book_145249_ocr.docx: rss_mb=84.1 MB
+2025-12-01 10:27:19 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-01 10:27:19 | INFO     | plagio:log_mem:29 | [mem] cross_extract: done fname=book_145249_ocr.docx: rss_mb=106.5 MB
+2025-12-01 10:27:23 | INFO     | plagio:cross_init_files:219 | [cross_init_files] session_id=1 docs=1
+2025-12-01 10:31:30 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 10:31:54 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-01 10:31:54 | INFO     | plagio:log_mem:29 | [mem] cross_extract: start fname=book_145249_ocr.docx: rss_mb=83.7 MB
+2025-12-01 10:31:54 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-01 10:31:54 | INFO     | plagio:log_mem:29 | [mem] cross_extract: done fname=book_145249_ocr.docx: rss_mb=105.5 MB
+2025-12-01 10:31:58 | INFO     | plagio:cross_init_files:222 | [cross_init_files] session_id=1 docs=1
+2025-12-01 11:07:30 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 11:14:49 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 11:15:08 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 11:58:27 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 12:04:56 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 12:10:43 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 12:15:19 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 12:16:51 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-01 12:34:00 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-02 11:35:22 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-02 11:39:52 | INFO     | plagio:cross_init:68 | [cross_init] session_id=1 docs=1
+2025-12-04 06:21:42 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 06:32:01 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 06:35:40 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:35:40 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145249_ocr.docx: rss_mb=84.1 MB
+2025-12-04 06:35:41 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-04 06:35:41 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145249_ocr.docx: rss_mb=106.4 MB
+2025-12-04 06:36:30 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 06:38:13 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=False, ocr_mode=speed
+2025-12-04 06:38:13 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145249_ocr.docx: rss_mb=83.9 MB
+2025-12-04 06:38:13 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-04 06:38:13 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145249_ocr.docx: rss_mb=105.7 MB
+2025-12-04 06:53:49 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 06:54:07 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:54:07 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145249_ocr.docx: rss_mb=84.1 MB
+2025-12-04 06:54:07 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-04 06:54:07 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145249_ocr.docx: rss_mb=105.9 MB
+2025-12-04 06:54:08 | INFO     | plagio:_get_or_create_session:96 | [cross_sessions] created session_id=1
+2025-12-04 06:54:08 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=0 docs_now=1
+2025-12-04 06:54:52 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145291_ocr.docx, ext=docx, bytes=140275, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:54:52 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145291_ocr.docx: rss_mb=106.2 MB
+2025-12-04 06:54:53 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145291_ocr.docx, title=book_145291_ocr, bytes=140275, tokens=25649
+2025-12-04 06:54:53 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145291_ocr.docx: rss_mb=106.6 MB
+2025-12-04 06:54:53 | INFO     | plagio:_load_lib:49 | Loaded native plagiarism lib: libplagio.so
+2025-12-04 06:54:53 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=1 docs_now=2
+2025-12-04 06:55:01 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145293_ocr.docx, ext=docx, bytes=117900, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:55:01 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145293_ocr.docx: rss_mb=107.9 MB
+2025-12-04 06:55:01 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145293_ocr.docx, title=book_145293_ocr, bytes=117900, tokens=18849
+2025-12-04 06:55:01 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145293_ocr.docx: rss_mb=113.0 MB
+2025-12-04 06:55:01 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=2 docs_now=3
+2025-12-04 06:55:37 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145293_ocr.docx, ext=docx, bytes=104386, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:55:37 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145293_ocr.docx: rss_mb=115.8 MB
+2025-12-04 06:55:37 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145293_ocr.docx, title=book_145293_ocr, bytes=104386, tokens=19272
+2025-12-04 06:55:37 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145293_ocr.docx: rss_mb=120.2 MB
+2025-12-04 06:55:38 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=3 docs_now=4
+2025-12-04 06:56:09 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145308_ocr.docx, ext=docx, bytes=360811, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:56:09 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145308_ocr.docx: rss_mb=120.4 MB
+2025-12-04 06:56:09 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145308_ocr.docx, title=book_145308_ocr, bytes=360811, tokens=76005
+2025-12-04 06:56:09 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145308_ocr.docx: rss_mb=125.2 MB
+2025-12-04 06:56:10 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=4 docs_now=5
+2025-12-04 06:56:22 | INFO     | plagio:delete_cross_session:642 | [cross_sessions] manual delete session_id=1 docs=5
+2025-12-04 06:57:52 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:57:52 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145249_ocr.docx: rss_mb=126.5 MB
+2025-12-04 06:57:52 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-04 06:57:52 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145249_ocr.docx: rss_mb=135.3 MB
+2025-12-04 06:57:54 | INFO     | plagio:_get_or_create_session:96 | [cross_sessions] created session_id=1
+2025-12-04 06:57:54 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=0 docs_now=1
+2025-12-04 06:58:03 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145291_ocr.docx, ext=docx, bytes=140275, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:58:03 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145291_ocr.docx: rss_mb=136.9 MB
+2025-12-04 06:58:03 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145291_ocr.docx, title=book_145291_ocr, bytes=140275, tokens=25649
+2025-12-04 06:58:03 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145291_ocr.docx: rss_mb=136.9 MB
+2025-12-04 06:58:03 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=1 docs_now=2
+2025-12-04 06:58:09 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145293_ocr.docx, ext=docx, bytes=102343, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:58:09 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145293_ocr.docx: rss_mb=137.9 MB
+2025-12-04 06:58:10 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145293_ocr.docx, title=book_145293_ocr, bytes=102343, tokens=18849
+2025-12-04 06:58:10 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145293_ocr.docx: rss_mb=142.0 MB
+2025-12-04 06:58:10 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=2 docs_now=3
+2025-12-04 06:58:29 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145308_ocr.docx, ext=docx, bytes=360811, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:58:29 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145308_ocr.docx: rss_mb=144.7 MB
+2025-12-04 06:58:30 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145308_ocr.docx, title=book_145308_ocr, bytes=360811, tokens=76005
+2025-12-04 06:58:30 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145308_ocr.docx: rss_mb=158.0 MB
+2025-12-04 06:58:31 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=3 docs_now=4
+2025-12-04 06:59:32 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145396_ocr.docx, ext=docx, bytes=194017, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 06:59:32 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145396_ocr.docx: rss_mb=158.4 MB
+2025-12-04 06:59:32 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145396_ocr.docx, title=book_145396_ocr, bytes=194017, tokens=44611
+2025-12-04 06:59:32 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145396_ocr.docx: rss_mb=158.4 MB
+2025-12-04 06:59:33 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=4 docs_now=5
+2025-12-04 07:02:31 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145531_ocr.docx, ext=docx, bytes=453312, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 07:02:31 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145531_ocr.docx: rss_mb=159.5 MB
+2025-12-04 07:02:31 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145531_ocr.docx, title=book_145531_ocr, bytes=453312, tokens=129551
+2025-12-04 07:02:31 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145531_ocr.docx: rss_mb=178.3 MB
+2025-12-04 07:02:33 | INFO     | plagio:session_check_file:594 | [cross_session] session_id=1 added idx=5 docs_now=6
+2025-12-04 07:19:57 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 09:51:38 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 09:59:53 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 10:02:42 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 10:03:30 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 10:03:31 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:03:31 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145249_ocr.docx: rss_mb=84.1 MB
+2025-12-04 10:03:31 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-04 10:03:31 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145249_ocr.docx: rss_mb=106.7 MB
+2025-12-04 10:03:32 | INFO     | plagio:_get_or_create_session:107 | [cross_sessions] created session_id=1
+2025-12-04 10:03:32 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=0 docs_now=1
+2025-12-04 10:03:45 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145291_ocr.docx, ext=docx, bytes=140275, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:03:45 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145291_ocr.docx: rss_mb=107.1 MB
+2025-12-04 10:03:45 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145291_ocr.docx, title=book_145291_ocr, bytes=140275, tokens=25649
+2025-12-04 10:03:45 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145291_ocr.docx: rss_mb=113.1 MB
+2025-12-04 10:03:45 | INFO     | plagio:_load_lib:51 | Loaded native plagiarism lib: libplagio.so
+2025-12-04 10:03:45 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=1 docs_now=2
+2025-12-04 10:04:41 | INFO     | plagio:<module>:27 | === main_ops started ===
+2025-12-04 10:06:46 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_1006868.pdf, ext=pdf, bytes=14285639, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:06:46 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_1006868.pdf: rss_mb=97.4 MB
+2025-12-04 10:06:46 | INFO     | plagio:extract_and_normalize_pdf:408 | [OCR] alpha_before=0.0 → starting Pytesseract OCR (mode=speed)
+2025-12-04 10:07:16 | INFO     | plagio:pytess_ocr_pdf:289 | [OCR] START mode=speed, pages=31, dpi=150, workers=8, psm_tries=False, heavy_filters=False
+2025-12-04 10:07:17 | INFO     | plagio:_ocr_one:324 | [OCR] page=1, mode=speed, len=8, best_psm=3, tries=[(3, 8)], sec=0.7764
+2025-12-04 10:07:28 | INFO     | plagio:_ocr_one:324 | [OCR] page=2, mode=speed, len=1050, best_psm=3, tries=[(3, 1050)], sec=11.7985
+2025-12-04 10:08:14 | INFO     | plagio:_ocr_one:324 | [OCR] page=4, mode=speed, len=2953, best_psm=3, tries=[(3, 2953)], sec=57.7992
+2025-12-04 10:08:20 | INFO     | plagio:_ocr_one:324 | [OCR] page=9, mode=speed, len=2190, best_psm=3, tries=[(3, 2190)], sec=63.1598
+2025-12-04 10:08:20 | INFO     | plagio:_ocr_one:324 | [OCR] page=6, mode=speed, len=2678, best_psm=3, tries=[(3, 2678)], sec=64.3527
+2025-12-04 10:08:21 | INFO     | plagio:_ocr_one:324 | [OCR] page=3, mode=speed, len=2918, best_psm=3, tries=[(3, 2918)], sec=64.6816
+2025-12-04 10:08:21 | INFO     | plagio:_ocr_one:324 | [OCR] page=5, mode=speed, len=2705, best_psm=3, tries=[(3, 2705)], sec=65.2385
+2025-12-04 10:08:22 | INFO     | plagio:_ocr_one:324 | [OCR] page=8, mode=speed, len=2874, best_psm=3, tries=[(3, 2874)], sec=65.5676
+2025-12-04 10:08:25 | INFO     | plagio:_ocr_one:324 | [OCR] page=7, mode=speed, len=2941, best_psm=3, tries=[(3, 2941)], sec=69.0429
+2025-12-04 10:08:49 | INFO     | plagio:_ocr_one:324 | [OCR] page=16, mode=speed, len=1426, best_psm=3, tries=[(3, 1426)], sec=27.7222
+2025-12-04 10:08:51 | INFO     | plagio:_ocr_one:324 | [OCR] page=10, mode=speed, len=2438, best_psm=3, tries=[(3, 2438)], sec=82.948
+2025-12-04 10:08:53 | INFO     | plagio:_ocr_one:324 | [OCR] page=12, mode=speed, len=2478, best_psm=3, tries=[(3, 2478)], sec=33.1845
+2025-12-04 10:08:53 | INFO     | plagio:_ocr_one:324 | [OCR] page=13, mode=speed, len=2680, best_psm=3, tries=[(3, 2680)], sec=32.8273
+2025-12-04 10:08:58 | INFO     | plagio:_ocr_one:324 | [OCR] page=15, mode=speed, len=2333, best_psm=3, tries=[(3, 2333)], sec=36.4078
+2025-12-04 10:08:58 | INFO     | plagio:_ocr_one:324 | [OCR] page=11, mode=speed, len=3159, best_psm=3, tries=[(3, 3159)], sec=44.3689
+2025-12-04 10:08:59 | INFO     | plagio:_ocr_one:324 | [OCR] page=14, mode=speed, len=2993, best_psm=3, tries=[(3, 2993)], sec=37.8057
+2025-12-04 10:09:00 | INFO     | plagio:_ocr_one:324 | [OCR] page=17, mode=speed, len=2321, best_psm=3, tries=[(3, 2321)], sec=35.2237
+2025-12-04 10:09:14 | INFO     | plagio:_ocr_one:324 | [OCR] page=18, mode=speed, len=2309, best_psm=3, tries=[(3, 2309)], sec=24.4376
+2025-12-04 10:09:20 | INFO     | plagio:_ocr_one:324 | [OCR] page=20, mode=speed, len=3059, best_psm=3, tries=[(3, 3059)], sec=27.2851
+2025-12-04 10:09:22 | INFO     | plagio:_ocr_one:324 | [OCR] page=22, mode=speed, len=2813, best_psm=3, tries=[(3, 2813)], sec=24.1294
+2025-12-04 10:09:23 | INFO     | plagio:_ocr_one:324 | [OCR] page=21, mode=speed, len=2756, best_psm=3, tries=[(3, 2756)], sec=29.6322
+2025-12-04 10:09:23 | INFO     | plagio:_ocr_one:324 | [OCR] page=23, mode=speed, len=2898, best_psm=3, tries=[(3, 2898)], sec=24.8801
+2025-12-04 10:09:34 | INFO     | plagio:_ocr_one:324 | [OCR] page=25, mode=speed, len=2127, best_psm=3, tries=[(3, 2127)], sec=33.3429
+2025-12-04 10:09:34 | INFO     | plagio:_ocr_one:324 | [OCR] page=28, mode=speed, len=841, best_psm=3, tries=[(3, 841)], sec=12.5344
+2025-12-04 10:09:34 | INFO     | plagio:_ocr_one:324 | [OCR] page=31, mode=speed, len=0, best_psm=3, tries=[(3, 0)], sec=0.7197
+2025-12-04 10:09:35 | INFO     | plagio:_ocr_one:324 | [OCR] page=24, mode=speed, len=2623, best_psm=3, tries=[(3, 2623)], sec=36.0284
+2025-12-04 10:09:36 | INFO     | plagio:_ocr_one:324 | [OCR] page=26, mode=speed, len=2438, best_psm=3, tries=[(3, 2438)], sec=21.9565
+2025-12-04 10:09:38 | INFO     | plagio:_ocr_one:324 | [OCR] page=19, mode=speed, len=1507, best_psm=3, tries=[(3, 1507)], sec=47.248
+2025-12-04 10:09:38 | INFO     | plagio:_ocr_one:324 | [OCR] page=30, mode=speed, len=3314, best_psm=3, tries=[(3, 3314)], sec=15.3308
+2025-12-04 10:09:39 | INFO     | plagio:_ocr_one:324 | [OCR] page=29, mode=speed, len=2983, best_psm=3, tries=[(3, 2983)], sec=16.2865
+2025-12-04 10:09:40 | INFO     | plagio:_ocr_one:324 | [OCR] page=27, mode=speed, len=2895, best_psm=3, tries=[(3, 2895)], sec=19.0834
+2025-12-04 10:09:40 | INFO     | plagio:pytess_ocr_pdf:348 | [OCR] DONE mode=speed, total=173.7169s
+2025-12-04 10:09:40 | INFO     | plagio:extract_and_normalize_pdf:428 | [OCR] success main lang=kaz+rus+eng, mode=speed, time=173.723s
+2025-12-04 10:09:40 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_1006868.pdf, title=book_1006868, bytes=14285639, tokens=8449
+2025-12-04 10:09:40 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_1006868.pdf: rss_mb=1535.6 MB
+2025-12-04 10:09:40 | INFO     | plagio:_get_or_create_session:107 | [cross_sessions] created session_id=1
+2025-12-04 10:09:40 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=0 docs_now=1
+2025-12-04 10:10:34 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:10:34 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145249_ocr.docx: rss_mb=1524.2 MB
+2025-12-04 10:10:35 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-04 10:10:35 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145249_ocr.docx: rss_mb=1530.0 MB
+2025-12-04 10:10:36 | INFO     | plagio:_load_lib:51 | Loaded native plagiarism lib: libplagio.so
+2025-12-04 10:10:36 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=1 docs_now=2
+2025-12-04 10:43:40 | INFO     | plagio:delete_cross_session:600 | [cross_sessions] manual delete session_id=1 docs=2
+2025-12-04 10:43:51 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:43:51 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145249_ocr.docx: rss_mb=1532.0 MB
+2025-12-04 10:43:52 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-04 10:43:52 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145249_ocr.docx: rss_mb=1537.3 MB
+2025-12-04 10:43:53 | INFO     | plagio:_get_or_create_session:107 | [cross_sessions] created session_id=1
+2025-12-04 10:43:53 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=0 docs_now=1
+2025-12-04 10:43:58 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145291_ocr.docx, ext=docx, bytes=140275, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:43:58 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145291_ocr.docx: rss_mb=1532.2 MB
+2025-12-04 10:43:58 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145291_ocr.docx, title=book_145291_ocr, bytes=140275, tokens=25649
+2025-12-04 10:43:58 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145291_ocr.docx: rss_mb=1532.2 MB
+2025-12-04 10:43:59 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=1 docs_now=2
+2025-12-04 10:44:02 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145293_ocr.docx, ext=docx, bytes=102343, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:44:02 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145293_ocr.docx: rss_mb=1532.9 MB
+2025-12-04 10:44:02 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145293_ocr.docx, title=book_145293_ocr, bytes=102343, tokens=18849
+2025-12-04 10:44:02 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145293_ocr.docx: rss_mb=1532.9 MB
+2025-12-04 10:44:02 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=2 docs_now=3
+2025-12-04 10:44:45 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145308_ocr.docx, ext=docx, bytes=347196, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:44:45 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145308_ocr.docx: rss_mb=1533.1 MB
+2025-12-04 10:44:46 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145308_ocr.docx, title=book_145308_ocr, bytes=347196, tokens=76211
+2025-12-04 10:44:46 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145308_ocr.docx: rss_mb=1536.5 MB
+2025-12-04 10:44:47 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=3 docs_now=4
+2025-12-04 10:46:33 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145396_ocr.docx, ext=docx, bytes=195246, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:46:33 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145396_ocr.docx: rss_mb=1537.6 MB
+2025-12-04 10:46:33 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145396_ocr.docx, title=book_145396_ocr, bytes=195246, tokens=44875
+2025-12-04 10:46:33 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145396_ocr.docx: rss_mb=1537.8 MB
+2025-12-04 10:46:34 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=4 docs_now=5
+2025-12-04 10:47:35 | INFO     | plagio:delete_cross_session:600 | [cross_sessions] manual delete session_id=1 docs=5
+2025-12-04 10:48:04 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145249_ocr.docx, ext=docx, bytes=389558, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:48:04 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145249_ocr.docx: rss_mb=1538.5 MB
+2025-12-04 10:48:04 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145249_ocr.docx, title=book_145249_ocr, bytes=389558, tokens=87724
+2025-12-04 10:48:04 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145249_ocr.docx: rss_mb=1541.7 MB
+2025-12-04 10:48:05 | INFO     | plagio:_get_or_create_session:107 | [cross_sessions] created session_id=1
+2025-12-04 10:48:05 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=0 docs_now=1
+2025-12-04 10:48:08 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145291_ocr.docx, ext=docx, bytes=140275, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:48:08 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145291_ocr.docx: rss_mb=1538.4 MB
+2025-12-04 10:48:08 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145291_ocr.docx, title=book_145291_ocr, bytes=140275, tokens=25649
+2025-12-04 10:48:08 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145291_ocr.docx: rss_mb=1538.4 MB
+2025-12-04 10:48:08 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=1 docs_now=2
+2025-12-04 10:48:10 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145293_ocr.docx, ext=docx, bytes=102343, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:48:10 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145293_ocr.docx: rss_mb=1538.2 MB
+2025-12-04 10:48:11 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145293_ocr.docx, title=book_145293_ocr, bytes=102343, tokens=18849
+2025-12-04 10:48:11 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145293_ocr.docx: rss_mb=1538.2 MB
+2025-12-04 10:48:11 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=2 docs_now=3
+2025-12-04 10:48:46 | INFO     | plagio:extract_text_from_file_bytes:68 | [cross_session_extract] start fname=book_145308_ocr.docx, ext=docx, bytes=347685, save_docx=False, ocr=True, ocr_mode=speed
+2025-12-04 10:48:46 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: start fname=book_145308_ocr.docx: rss_mb=1538.4 MB
+2025-12-04 10:48:46 | INFO     | plagio:extract_text_from_file_bytes:156 | [cross_session_extract] done fname=book_145308_ocr.docx, title=book_145308_ocr, bytes=347685, tokens=76517
+2025-12-04 10:48:46 | INFO     | plagio:log_mem:29 | [mem] cross_session_extract: done fname=book_145308_ocr.docx: rss_mb=1540.8 MB
+2025-12-04 10:48:48 | INFO     | plagio:session_check_file:552 | [cross_session] session_id=1 added idx=3 docs_now=4

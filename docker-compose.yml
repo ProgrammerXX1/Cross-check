@@ -1,0 +1,23 @@
+services:
+  plagio-b:
+    image: oysyn/plagio-b:1.0
+    build: .
+    container_name: plagio-b
+    command: >
+      uvicorn app.main:app
+      --host 0.0.0.0
+      --port 8003
+      --workers 1
+    environment:
+      - PLAGIO_ROOT=/runtime
+      - PLAGIO_OCR_LANG=kaz+rus+eng
+      - PLAGIO_OCR_WORKERS=8       
+    volumes:
+      - ./runtime:/runtime
+    ports:
+      - "8003:8003"
+    mem_limit: 80g
+    memswap_limit: 80g 
+    cpuset: "8-23"
+    cpus: "16"         
+
